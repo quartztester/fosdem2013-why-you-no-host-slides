@@ -1,5 +1,7 @@
 # Why you no host? — FOSDEM 2013 slides
 
+**[Scroll through all slides →](SLIDES.md)**
+
 Slides from the talk **"Why you no host?"** by **Alexis Gavoty** (YunoHost project),
 presented at [FOSDEM 2013, CrossDistro day](https://archive.fosdem.org/2013/schedule/event/younohost/).
 

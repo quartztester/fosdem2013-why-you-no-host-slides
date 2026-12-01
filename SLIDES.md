@@ -22,9 +22,9 @@
 
 ![05_3m24_one_does_not_simply_install_a_web_app](slides/05_3m24_one_does_not_simply_install_a_web_app.png)
 
-## 06 — 4m06
+## 06 — 4m46
 
-![06_4m06_what_do_we_want](slides/06_4m06_what_do_we_want.png)
+![06_4m46_what_do_we_want](slides/06_4m46_what_do_we_want.png)
 
 ## 07 — 7m08
 

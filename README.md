@@ -26,4 +26,4 @@ Framed here for archival purposes with attribution to both.
 
 ## Transcript
 
-Machine-generated transcript (TRANSCRIPT.md / TRANSCRIPT.vtt) from the FOSDEM recording — faster-whisper medium int8, unreviewed.
+The talk was delivered **in English**. Machine-generated **English** transcript (`TRANSCRIPT.md` / `TRANSCRIPT.vtt`, faster-whisper medium int8, unreviewed).

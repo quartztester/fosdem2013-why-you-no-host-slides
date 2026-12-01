@@ -23,3 +23,7 @@ Not every slide survives the extraction:
 
 Copyright of the slides belongs to the speaker; the recording to FOSDEM.
 Framed here for archival purposes with attribution to both.
+
+## Transcript
+
+Machine-generated transcript (TRANSCRIPT.md / TRANSCRIPT.vtt) from the FOSDEM recording — faster-whisper medium int8, unreviewed.
